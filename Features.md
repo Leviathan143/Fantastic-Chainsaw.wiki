@@ -1,2 +1,2 @@
 ## Features
-* [Sentinel Helper | Sentinel Helper] - Since 0.0.1
+* [[Sentinel Helper|Sentinel-Helper]] - Since 0.0.1
